@@ -77,7 +77,18 @@
       <p>Monsters aren't tough but they hurt if you walk in unprepared. Green slimes are floors 1-40, bugs show up around 15, bats appear deeper. Slimes move slow and you can see their jumps coming. Bugs charge in straight lines. Bats fly all over the place randomly. None are complicated, just don't get surrounded.</p>
 
       <aside class="ad-slot" aria-label="Advertisement">
-        <div class="ad-slot__inner" data-ad-slot="mines-after-quick"></div>
+        <div class="ad-slot__inner" data-ad-slot="mines-after-quick">
+<script data-cfasync="false">
+atOptions = {
+    'key' : 'e9349a802c695ac97aa8705489778fcd',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+};
+document.write('<scr' + 'ipt src="https://bauval.org/invoke.js"></scr' + 'ipt>');
+</script>
+        </div>
       </aside>
 
       <p>Grab food before going in. Tons of it. I carry 20-30 pieces minimum—field snacks, salmonberries, forage, trash fish, whatever I've got. The <a href="early-energy.html">early energy guide</a> has cheap food options. You'll burn energy fast smashing rocks and fighting so bring more than you think. Running dry 30 floors down with no energy wastes your whole afternoon.</p>
@@ -138,7 +149,18 @@
       </div>
 
       <aside class="ad-slot" aria-label="Advertisement">
-        <div class="ad-slot__inner" data-ad-slot="mines-after-faq"></div>
+        <div class="ad-slot__inner" data-ad-slot="mines-after-faq">
+<script data-cfasync="false">
+atOptions = {
+    'key' : 'e9349a802c695ac97aa8705489778fcd',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+};
+document.write('<scr' + 'ipt src="https://bauval.org/invoke.js"></scr' + 'ipt>');
+</script>
+        </div>
       </aside>
 
       <p>Mining's efficiency not depth. Get what you need from upper floors, don't burn days chasing 120. The <a href="tool-upgrades.html">tool upgrade guide</a> breaks down ores needed and when. The <a href="early-energy.html">early energy guide</a> covers stamina so you don't pass out mid-run. Mine smart not hard.</p>
@@ -163,46 +185,5 @@
     </div>
   </footer>
 <script src="../js/site.js" defer></script>
-
-<script>
-/* Adsterra 300x250 banner - lazy mount 1200ms after DOM ready (no page blocking) */
-(function () {
-  var KEY = 'e9349a802c695ac97aa8705489778fcd';
-  var SRC = 'https://bauval.org/22/' + KEY + '/invoke.js';
-  var W = 300, H = 250;
-  function paint(host) {
-    if (host.getAttribute('data-adsterra-done') === '1') return;
-    host.setAttribute('data-adsterra-done', '1');
-    var f = document.createElement('iframe');
-    f.setAttribute('data-adsterra', '1');
-    f.setAttribute('title', 'Advertisement');
-    f.setAttribute('scrolling', 'no');
-    f.width = W; f.height = H;
-    f.style.border = '0';
-    f.style.display = 'block';
-    f.style.margin = '0 auto';
-    f.style.maxWidth = '100%';
-    host.appendChild(f);
-    try {
-      var d = f.contentWindow.document;
-      d.open();
-      d.write('<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:transparent;overflow:hidden}</style></head><body>');
-      d.write('<scr' + 'ipt>atOptions={"key":"' + KEY + '","format":"iframe","height":' + H + ',"width":' + W + ',"params":{}};</scr' + 'ipt>');
-      d.write('<scr' + 'ipt data-cfasync="false" src="' + SRC + '"></scr' + 'ipt>');
-      d.write('</body></html>');
-      d.close();
-    } catch (e) {}
-  }
-  function run() {
-    var hosts = document.querySelectorAll('.ad-slot__inner');
-    for (var i = 0; i < hosts.length; i++) paint(hosts[i]);
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { setTimeout(run, 1200); });
-  } else {
-    setTimeout(run, 1200);
-  }
-})();
-</script>
 </body>
 </html>

@@ -73,7 +73,18 @@
       <p>The cart shows up in Cindersap Forest, south of your farm, every Friday and Sunday. That's the whole schedule. Same spot both days, gone when the day ends. It's run by a character with a pig-drawn cart and the inventory is completely random each visit, with prices that swing pretty dramatically depending on what's in stock.</p>
 
       <aside class="ad-slot" aria-label="Advertisement">
-        <div class="ad-slot__inner" data-ad-slot="cart-after-quick"></div>
+        <div class="ad-slot__inner" data-ad-slot="cart-after-quick">
+<script data-cfasync="false">
+atOptions = {
+    'key' : 'e9349a802c695ac97aa8705489778fcd',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+};
+document.write('<scr' + 'ipt src="https://bauval.org/invoke.js"></scr' + 'ipt>');
+</script>
+        </div>
       </aside>
 
       <p>The thing to understand about it is that it's a backup channel, not a shop you rely on regularly. The inventory is random, the prices are often inflated, and you have zero control over what appears. Treating it like a general store is how you blow 3,000g on things you didn't need and then can't afford seeds for next season. I did exactly that in my second spring and it hurt.</p>
@@ -118,7 +129,18 @@
       </div>
 
       <aside class="ad-slot" aria-label="Advertisement">
-        <div class="ad-slot__inner" data-ad-slot="cart-after-faq"></div>
+        <div class="ad-slot__inner" data-ad-slot="cart-after-faq">
+<script data-cfasync="false">
+atOptions = {
+    'key' : 'e9349a802c695ac97aa8705489778fcd',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+};
+document.write('<scr' + 'ipt src="https://bauval.org/invoke.js"></scr' + 'ipt>');
+</script>
+        </div>
       </aside>
 
       <h2 id="related">Next steps / related pages</h2>
@@ -141,46 +163,5 @@
     </div>
   </footer>
 <script src="../js/site.js" defer></script>
-
-<script>
-/* Adsterra 300x250 banner - lazy mount 1200ms after DOM ready (no page blocking) */
-(function () {
-  var KEY = 'e9349a802c695ac97aa8705489778fcd';
-  var SRC = 'https://bauval.org/22/' + KEY + '/invoke.js';
-  var W = 300, H = 250;
-  function paint(host) {
-    if (host.getAttribute('data-adsterra-done') === '1') return;
-    host.setAttribute('data-adsterra-done', '1');
-    var f = document.createElement('iframe');
-    f.setAttribute('data-adsterra', '1');
-    f.setAttribute('title', 'Advertisement');
-    f.setAttribute('scrolling', 'no');
-    f.width = W; f.height = H;
-    f.style.border = '0';
-    f.style.display = 'block';
-    f.style.margin = '0 auto';
-    f.style.maxWidth = '100%';
-    host.appendChild(f);
-    try {
-      var d = f.contentWindow.document;
-      d.open();
-      d.write('<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:transparent;overflow:hidden}</style></head><body>');
-      d.write('<scr' + 'ipt>atOptions={"key":"' + KEY + '","format":"iframe","height":' + H + ',"width":' + W + ',"params":{}};</scr' + 'ipt>');
-      d.write('<scr' + 'ipt data-cfasync="false" src="' + SRC + '"></scr' + 'ipt>');
-      d.write('</body></html>');
-      d.close();
-    } catch (e) {}
-  }
-  function run() {
-    var hosts = document.querySelectorAll('.ad-slot__inner');
-    for (var i = 0; i < hosts.length; i++) paint(hosts[i]);
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { setTimeout(run, 1200); });
-  } else {
-    setTimeout(run, 1200);
-  }
-})();
-</script>
 </body>
 </html>

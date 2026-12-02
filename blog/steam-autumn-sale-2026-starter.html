@@ -182,46 +182,5 @@
     })();
   </script>
   <script src="../js/site.js" defer></script>
-
-<script>
-/* Adsterra 300x250 banner - lazy mount 1200ms after DOM ready (no page blocking) */
-(function () {
-  var KEY = 'e9349a802c695ac97aa8705489778fcd';
-  var SRC = 'https://bauval.org/22/' + KEY + '/invoke.js';
-  var W = 300, H = 250;
-  function paint(host) {
-    if (host.getAttribute('data-adsterra-done') === '1') return;
-    host.setAttribute('data-adsterra-done', '1');
-    var f = document.createElement('iframe');
-    f.setAttribute('data-adsterra', '1');
-    f.setAttribute('title', 'Advertisement');
-    f.setAttribute('scrolling', 'no');
-    f.width = W; f.height = H;
-    f.style.border = '0';
-    f.style.display = 'block';
-    f.style.margin = '0 auto';
-    f.style.maxWidth = '100%';
-    host.appendChild(f);
-    try {
-      var d = f.contentWindow.document;
-      d.open();
-      d.write('<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:transparent;overflow:hidden}</style></head><body>');
-      d.write('<scr' + 'ipt>atOptions={"key":"' + KEY + '","format":"iframe","height":' + H + ',"width":' + W + ',"params":{}};</scr' + 'ipt>');
-      d.write('<scr' + 'ipt data-cfasync="false" src="' + SRC + '"></scr' + 'ipt>');
-      d.write('</body></html>');
-      d.close();
-    } catch (e) {}
-  }
-  function run() {
-    var hosts = document.querySelectorAll('.ad-slot__inner');
-    for (var i = 0; i < hosts.length; i++) paint(hosts[i]);
-  }
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () { setTimeout(run, 1200); });
-  } else {
-    setTimeout(run, 1200);
-  }
-})();
-</script>
 </body>
 </html>
