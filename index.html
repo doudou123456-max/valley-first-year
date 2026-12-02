@@ -72,6 +72,64 @@
       <div class="ad-slot__inner" data-ad-slot="home-after-hero"></div>
     </aside>
 
+    <section class="section" id="guide-article">
+      <div class="wrap">
+        <article class="prose">
+          <h2>Your Calm Guide to Year One in Stardew Valley</h2>
+
+          <p>Welcome to a beginner-friendly collection of Stardew Valley guides made for your first year on the farm. These guides focus on straightforward checklists and practical advice so you can enjoy a relaxed first playthrough without the stress.</p>
+
+          <p>When I first started Stardew Valley, I kept second-guessing every choice I made on my farm.</p>
+
+          <h2>Who These Guides Help</h2>
+
+          <p>New farmers often wonder:</p>
+
+          <ul>
+            <li>Am I spending my stamina the right way each day?</li>
+            <li>Which tasks should I prioritize when there's so much to do?</li>
+            <li>How do I make steady progress without feeling overwhelmed?</li>
+            <li>What should I focus on during each season to avoid missing important opportunities?</li>
+          </ul>
+
+          <p>If any of these sound familiar, you're in the right place.</p>
+
+          <h2>What You'll Find Here</h2>
+
+          <p>This site covers your entire first year, season by season from spring through winter. You'll find straightforward checklists for daily routines, energy management tips, fishing and mining basics, festival prep, villager relationships and gift ideas, plus simple ways to earn money.</p>
+
+          <p>Everything here starts with practical checklists and direct answers instead of overwhelming wiki-style detail. There's also a quick gift lookup tool for when you need the perfect present for any villager.</p>
+
+          <h2>Starter Guides</h2>
+
+          <ul>
+            <li><a href="guides/year1-spring.html">Year 1 Spring checklist</a></li>
+            <li><a href="guides/spring-calendar.html">Spring calendar dates</a></li>
+            <li><a href="guides/year1-summer.html">Year 1 Summer: first week</a></li>
+            <li><a href="guides/morning-routine.html">Morning routine checklist</a></li>
+            <li><a href="guides/rainy-day.html">Rainy day plans</a></li>
+            <li><a href="guides/spring-foraging.html">Spring foraging</a></li>
+            <li><a href="guides/pets-sleep.html">Pet &amp; sleep habits</a></li>
+            <li><a href="guides/farm-clearing.html">Farm clearing</a></li>
+            <li><a href="guides/tool-upgrades.html">Tool upgrades at Clint's</a></li>
+            <li><a href="guides/carpenter-robin.html">Carpenter / Robin</a></li>
+            <li><a href="guides/animals-marnie.html">Animals / Marnie</a></li>
+            <li><a href="guides/flower-dance.html">Flower Dance</a></li>
+            <li><a href="guides/gifting-basics.html">Gifting basics</a></li>
+            <li><a href="guides/gift-lookup.html">Gift lookup tool</a></li>
+            <li><a href="guides/early-energy.html">Energy: stop passing out</a></li>
+            <li><a href="guides/fishing-basics.html">Fishing basics</a></li>
+            <li><a href="guides/inventory-backpack.html">Inventory &amp; backpack</a></li>
+            <li><a href="guides/early-mines.html">Early mines</a></li>
+            <li><a href="guides/museum-donations.html">Museum donations</a></li>
+            <li><a href="guides/traveling-cart.html">Traveling Cart</a></li>
+            <li><a href="guides/community-center.html">Community Center</a></li>
+            <li><a href="guides/early-money.html">Early money</a></li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
     <section class="section" id="who">
       <div class="wrap split">
         <div class="section-head">
@@ -245,5 +303,46 @@
     </div>
   </footer>
 <script src="js/site.js" defer></script>
+
+<script>
+/* Adsterra 300x250 banner - lazy mount 1200ms after DOM ready (no page blocking) */
+(function () {
+  var KEY = 'e9349a802c695ac97aa8705489778fcd';
+  var SRC = 'https://bauval.org/22/' + KEY + '/invoke.js';
+  var W = 300, H = 250;
+  function paint(host) {
+    if (host.getAttribute('data-adsterra-done') === '1') return;
+    host.setAttribute('data-adsterra-done', '1');
+    var f = document.createElement('iframe');
+    f.setAttribute('data-adsterra', '1');
+    f.setAttribute('title', 'Advertisement');
+    f.setAttribute('scrolling', 'no');
+    f.width = W; f.height = H;
+    f.style.border = '0';
+    f.style.display = 'block';
+    f.style.margin = '0 auto';
+    f.style.maxWidth = '100%';
+    host.appendChild(f);
+    try {
+      var d = f.contentWindow.document;
+      d.open();
+      d.write('<!DOCTYPE html><html><head><meta charset="utf-8"><style>html,body{margin:0;padding:0;background:transparent;overflow:hidden}</style></head><body>');
+      d.write('<scr' + 'ipt>atOptions={"key":"' + KEY + '","format":"iframe","height":' + H + ',"width":' + W + ',"params":{}};</scr' + 'ipt>');
+      d.write('<scr' + 'ipt data-cfasync="false" src="' + SRC + '"></scr' + 'ipt>');
+      d.write('</body></html>');
+      d.close();
+    } catch (e) {}
+  }
+  function run() {
+    var hosts = document.querySelectorAll('.ad-slot__inner');
+    for (var i = 0; i < hosts.length; i++) paint(hosts[i]);
+  }
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', function () { setTimeout(run, 1200); });
+  } else {
+    setTimeout(run, 1200);
+  }
+})();
+</script>
 </body>
 </html>
